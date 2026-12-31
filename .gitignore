@@ -35,7 +35,7 @@ development_tracking.xlsx
 IPO tracker data*.xlsx
 
 # Local SQLite caches (screener and swing price databases)
-*.db
+
 
 # Office lock files
 ~$*
